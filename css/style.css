@@ -978,6 +978,14 @@ a.apt-card-hero { display: block; text-decoration: none; cursor: pointer; }
 .fade-in-delay-3 { animation-delay: .3s; }
 
 /* ── Responsive ── */
+/* 29.12.2026: 4 annunci in alto, griglia 2x2 compatta */
+.hero-visual-4 { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.hero-visual-4 .apt-thumb { height: 120px; }
+.hero-visual-4 .apt-thumb-overlay i { font-size: 2.2rem; }
+.hero-visual-4 .apt-info { padding: .7rem .8rem; }
+.hero-visual-4 .apt-info h4 { font-size: .88rem; line-height: 1.25; }
+.hero-visual-4 .apt-card-hero:hover { transform: translateY(-4px); }
+
 @media (max-width: 1024px) {
   .hero-content { grid-template-columns: 1fr; gap: 3rem; }
   .hero-visual { display: none; }
